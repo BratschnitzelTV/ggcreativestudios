@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — GG Creative Studios</title>
+  <meta name="description" content="Contact Gerald Spruyt — live lighting technician and musician, Wetteren, Belgium." />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="./index.html" class="nav-logo">GG<span>Creative</span>Studios</a>
+    <ul class="nav-links">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./portfolio.html">Portfolio</a></li>
+      <li><a href="./services.html">Services</a></li>
+      <li><a href="./music.html">Music</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="./index.html">Home</a>
+    <a href="./portfolio.html">Portfolio</a>
+    <a href="./services.html">Services</a>
+    <a href="./music.html">Music</a>
+    <a href="./about.html">About</a>
+    <a href="./contact.html">Contact</a>
+  </div>
+
+  <div class="page-header">
+    <p class="page-header-label">Reach Out</p>
+    <h1 class="page-header-title">Contact</h1>
+    <p class="page-header-sub">Available for shows, tours, and productions across Belgium and beyond.</p>
+  </div>
+
+  <section>
+    <div class="section-inner">
+      <div class="contact-layout">
+
+        <!-- INFO -->
+        <div class="contact-info fade-in">
+          <div class="contact-item">
+            <div class="contact-item-label">Email</div>
+            <a href="mailto:gerald.creativestudios@gmail.com" class="contact-item-value">
+              gerald.creativestudios@gmail.com
+            </a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">Instagram</div>
+            <a href="#" class="contact-item-value">@ggcreativestudios</a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">LinkedIn</div>
+            <a href="#" class="contact-item-value">Gerald Spruyt</a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">Location</div>
+            <span class="contact-item-value">Wetteren, Belgium</span>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">VAT Number</div>
+            <span class="contact-item-value">BE — add your VAT here</span>
+          </div>
+          <div style="margin-top:2.5rem; color:var(--muted); font-size:0.85rem; line-height:1.75;">
+            Typical response within 24 hours.<br>
+            For urgent bookings, email directly.
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <!-- Connect to Formspree or Netlify Forms to make this functional -->
+        <div class="fade-in delay-1">
+          <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Show booking / collaboration / other" />
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about the show, venue, date, and what you need." required></textarea>
+            </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+          <p style="color:var(--muted); font-size:0.72rem; letter-spacing:0.08em; margin-top:1rem;">
+            * Connect Formspree to activate this form — or just use email directly.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">GG<span>Creative</span>Studios</div>
+    <ul class="footer-links">
+      <li><a href="mailto:gerald.creativestudios@gmail.com">Email</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">LinkedIn</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2024 GG Creative Studios — Gerald Spruyt</p>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
